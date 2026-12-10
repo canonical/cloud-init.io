@@ -20,15 +20,15 @@
     "autoprefixer": "^10.4.22",
     "github-buttons": "2.33.1",
     "postcss": "8.4.33",
-    "postcss-cli": "^11.0.1",
+    "postcss-cli": "^12.0.0",
     "sass": "^1.95.1",
     "vanilla-framework": "4.6.0"
   },
   "devDependencies": {
-    "concurrently": "7.6.0",
-    "stylelint": "14.16.1",
-    "stylelint-config-standard-scss": "6.1.0",
-    "stylelint-order": "6.0.4",
+    "concurrently": "10.1.0",
+    "stylelint": "18.2.0",
+    "stylelint-config-standard-scss": "18.0.0",
+    "stylelint-order": "9.0.0",
     "watch-cli": "0.2.3"
   }
 }
